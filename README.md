@@ -28,14 +28,17 @@ It extracts plain text from multiple file formats and indexes them into **Chroma
 
 ## Setup
 
-```bash
+# Step 1 — Create virtual environment
+python -m venv venv
 
+# Step 2 — Activate it
+# Windows:
+venv\Scripts\activate
+# Mac/Linux:
+source venv/bin/activate
 
-#  Install all dependencies
+# Step 3 — Install dependencies
 pip install -r requirements.txt
-```
-
-
 
 ## Usage
 
