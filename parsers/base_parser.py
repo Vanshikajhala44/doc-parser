@@ -25,5 +25,5 @@ class BaseParser:
         return {
             "source": os.path.basename(file_path),
             "document_type": self.document_type,
-            "file_path": file_path
+            
         }
